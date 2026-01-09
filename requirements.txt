@@ -1,6 +1,8 @@
 langgraph
 qdrant-client
 fastapi
+#----safe----#
 uvicorn
-langchain
-langchain_community
+#----optional----#
+# langchain
+# langchain_community
